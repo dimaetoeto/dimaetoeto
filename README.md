@@ -11,6 +11,7 @@ I hold a master's degree with honours in instrument engineering from ITMO Univer
 
 ## Science
 
+- [emsizer](https://github.com/dimaetoeto/emsizer): measures particle sizes on electron microscope images
 - [paper-number-check](https://github.com/dimaetoeto/paper-number-check): finds numbers in a paper that contradict each other
 
 ## Sound
