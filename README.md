@@ -30,6 +30,4 @@ I hold a master's degree with honours in instrument engineering from ITMO Univer
 - [small-automation](https://github.com/dimaetoeto/small-automation): concert camera sync, loudness map, Apple Health summary
 - [hy320-hdmi-launcher](https://github.com/dimaetoeto/hy320-hdmi-launcher): a home screen that takes a projector straight to HDMI
 
-I work with AI coding agents, and they wrote much of the code here.
-
 По-русски: программист, преподаю математику, пишу музыку. Здесь мои открытые проекты.
